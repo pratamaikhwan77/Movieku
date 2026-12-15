@@ -1,0 +1,198 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10131f;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: #191e30;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    color: #8b78ff;
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #c4c4d0;
+}
+
+/* MAIN */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+/* SEARCH */
+.search {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.search input {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.search button {
+    padding: 12px 25px;
+    background: #7564e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search button:hover {
+    background: #5745c8;
+}
+
+/* JUDUL */
+h2 {
+    margin-bottom: 20px;
+}
+
+/* DAFTAR FILM */
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 20px;
+}
+
+.movie-card {
+    background: #1c2235;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-6px);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.movie-card h3 {
+    font-size: 15px;
+    padding: 12px;
+}
+
+.movie-card p {
+    color: #b7b7c9;
+    padding: 0 12px 12px;
+    font-size: 13px;
+}
+
+/* DETAIL FILM */
+#detailContent {
+    background: #1c2235;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.detail-poster {
+    width: 220px;
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+#detailContent p {
+    line-height: 1.7;
+    margin: 10px 0;
+}
+
+#backButton {
+    padding: 12px 20px;
+    background: #7564e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* STATUS */
+#status {
+    margin-bottom: 20px;
+    color: #aaa;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #191e30;
+    color: #aaa;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE */
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 94%;
+    }
+
+    .movie-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .movie-card img {
+        height: 210px;
+    }
+}
+
+/* Loading Spinner */
+.loading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 30px;
+    color: #ffffff;
+}
+
+.spinner {
+    width: 32px;
+    height: 32px;
+    border: 4px solid #44445f;
+    border-top: 4px solid #7965ed;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}

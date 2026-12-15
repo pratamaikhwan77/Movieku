@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieKu - Katalog Film</title>
+</head>
+<body>
+
+    <header>
+        <h1>MovieKu</h1>
+        <p>Temukan film favoritmu</p>
+    </header>
+
+    <main>
+        <section class="search">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Cari judul film..."
+            >
+            <button id="searchButton">Cari</button>
+        </section>
+
+        <section id="listSection">
+            <h2 id="sectionTitle">Film Populer</h2>
+            <p id="status"></p>
+            <div id="movieList" class="movie-container"></div>
+        </section>
+
+        <section id="detailSection" hidden>
+            <button id="backButton">← Kembali</button>
+            <div id="detailContent"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>MovieKu © 2026</p>
+        <p>Data dan gambar film disediakan oleh TMDB.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
